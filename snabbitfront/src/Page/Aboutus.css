@@ -1,0 +1,56 @@
+.aboutus {
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+    text-align: center;
+}
+
+.aboutus-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.aboutus-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.aboutus-content {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+.about_number{
+    color: var(--primary-color);
+}
+.about_title
+{
+    color: var(--secondary-color);
+}
+
+/* Responsive typography and spacing */
+@media (max-width: 768px){
+  .aboutus{
+    padding: 36px 16px;
+  }
+  .aboutus-title{
+    font-size: 2rem;
+  }
+  .aboutus-content{
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 480px){
+  .aboutus{
+    padding: 28px 12px;
+  }
+  .aboutus-title{
+    font-size: 1.6rem;
+  }
+  .aboutus-content{
+    font-size: 1rem;
+  }
+}

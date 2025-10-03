@@ -1,0 +1,40 @@
+.login
+{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.login form
+{
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+}
+
+.login img
+{
+    width: 64px;
+    height: 64px;
+}
+
+.login .btn
+{
+    background-color: var(--primary-color, #0d6efd);
+    color: #fff;
+    width: 100%;
+}
+
+@media (max-width: 576px)
+{
+    .login
+    {
+        padding: 16px;
+    }
+    .login form
+    {
+        padding: 24px !important;
+    }
+}

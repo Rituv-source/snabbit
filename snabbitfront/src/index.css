@@ -1,0 +1,31 @@
+/* Global responsive helpers */
+*{
+  box-sizing: border-box;
+}
+
+img, video{
+  max-width: 100%;
+  height: auto;
+}
+
+/* Typography scale on small screens */
+@media (max-width: 768px){
+  body{
+    font-size: 15px;
+  }
+  .btn{
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 480px){
+  body{
+    font-size: 14px;
+  }
+  .btn{
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}
+
